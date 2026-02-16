@@ -1,0 +1,3 @@
+*.cov
+*.out
+.claude/tdd-guard/data/modifications.js
